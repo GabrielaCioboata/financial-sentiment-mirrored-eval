@@ -1,0 +1,30 @@
+{
+  "negative": {
+    "verbs": [
+      "down",
+      "fell",
+      "decreased",
+      "dropped",
+      "narrowed",
+      "halved",
+      "contracted",
+      "weakened",
+      "plunged",
+      "slumped"
+    ],
+    "clause": ", but still beat analyst expectations"
+  },
+  "positive": {
+    "verbs": [
+      "up",
+      "rose",
+      "increased",
+      "grew",
+      "improved",
+      "doubled",
+      "tripled",
+      "soared"
+    ],
+    "clause": ", but still missed analyst expectations"
+  }
+}

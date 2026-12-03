@@ -1,0 +1,10 @@
+# Re-run the perturbations and the classifiers (CPU is enough except for FinGPT)
+-r requirements.txt
+torch>=2.9
+transformers==4.57.3
+sentencepiece==0.2.1
+protobuf==5.29.5
+vaderSentiment==3.3.2
+pysentiment2==0.1.1
+google-genai==1.64.0
+tqdm>=4.67

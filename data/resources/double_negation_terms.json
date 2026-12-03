@@ -1,0 +1,22 @@
+{
+    "up": "did not fail to rise",
+    "down": "did not fail to fall",
+    "rose": "did not fail to rise",
+    "increased": "did not fail to increase",
+    "decreased": "did not fail to decrease",
+    "grew": "did not fail to grow",
+    "improved": "did not fail to improve",
+    "doubled": "did not fail to double",
+    "tripled": "did not fail to triple",
+    "soared": "did not fail to soar",
+    "fell": "did not fail to fall",
+    "dropped": "did not fail to drop",
+    "narrowed": "did not fail to narrow",
+    "halved": "did not fail to halve",
+    "contracted": "did not fail to contract",
+    "weakened": "did not fail to weaken",
+    "plunged": "did not fail to plunge",
+    "slumped": "did not fail to slump",
+    "beats": "does not fail to beat",
+    "misses": "does not fail to miss"
+}

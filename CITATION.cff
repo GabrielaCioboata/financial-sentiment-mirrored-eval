@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the paper below."
+title: "A Mirrored Adversarial Evaluation of Financial Sentiment Classifiers Used in Automated Decision Support: data and code"
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+authors:
+  - family-names: Cioboata
+    given-names: Gabriela
+    affiliation: Transilvania University of Brasov
+  - family-names: Bildea
+    given-names: Teodor-Stefan
+    affiliation: Transilvania University of Brasov
+  - family-names: Briciu
+    given-names: Victor-Alexandru
+    affiliation: Transilvania University of Brasov
+preferred-citation:
+  type: article
+  title: "A Mirrored Adversarial Evaluation of Financial Sentiment Classifiers Used in Automated Decision Support"
+  year: 2026
+  authors:
+    - family-names: Cioboata
+      given-names: Gabriela
+    - family-names: Bildea
+      given-names: Teodor-Stefan
+    - family-names: Briciu
+      given-names: Victor-Alexandru

@@ -1,0 +1,5 @@
+# Reproduce every table and figure of the paper from the released data (no API key, no GPU)
+pandas>=2.2
+numpy>=2.1
+scipy>=1.15
+matplotlib>=3.10

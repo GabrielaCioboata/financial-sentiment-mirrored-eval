@@ -1,0 +1,5 @@
+# FinGPT only: a CUDA GPU with about 10 GB of memory (the study used a Google Colab T4)
+-r requirements-models.txt
+peft==0.18.1
+bitsandbytes==0.49.1
+accelerate==1.12.0
