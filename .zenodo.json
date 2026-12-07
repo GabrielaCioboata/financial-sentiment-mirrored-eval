@@ -1,0 +1,14 @@
+{
+  "title": "A Mirrored Adversarial Evaluation of Financial Sentiment Classifiers Used in Automated Decision Support: data and code",
+  "upload_type": "dataset",
+  "description": "Data, prompts and code of the paper 'A Mirrored Adversarial Evaluation of Financial Sentiment Classifiers Used in Automated Decision Support'. Fourteen sentiment classifiers are tested on four controlled perturbations of financial headlines (semantic inversion, double negation, expectation framing and counter-factor framing). The archive contains the original and perturbed sentence pairs, every classifier's predictions, every prompt, and the scripts that build the pairs, obtain the predictions and reproduce the statistics and figures. The 590 sentences from the Financial PhraseBank and SEntFiN 1.0 are not redistributed because of their non-commercial licences; src/restore_text.py rebuilds them from the original datasets and verifies the result against SHA-256 hashes.",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [
+    {"name": "Cioboata, Gabriela", "affiliation": "Transilvania University of Brașov"},
+    {"name": "Bildea, Teodor-Stefan", "affiliation": "Transilvania University of Brașov", "orcid": "0009-0007-8140-5139"},
+    {"name": "Briciu, Victor-Alexandru", "affiliation": "Transilvania University of Brașov", "orcid": "0000-0002-7506-8099"}
+  ],
+  "keywords": ["financial sentiment analysis", "adversarial robustness", "large language models", "FinBERT", "model risk", "decision support systems"],
+  "version": "1.1.0"
+}

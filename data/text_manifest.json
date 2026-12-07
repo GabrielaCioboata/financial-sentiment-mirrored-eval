@@ -1,0 +1,9 @@
+{
+  "data/corpus.csv": "7ec4c7601ac94897a26c13eea790e04bf4dea2a83366b0163f5df6edc0f70792",
+  "data/pairs/A1_semantic_inversion.csv": "63c45679b7a517f8fcbe6e3b27c66f32c77d7e13983a844aa7dfe44d2e5ff32e",
+  "data/pairs/A2_double_negation.csv": "8a07da71300d24c2354cd01ceb043e565a6845011b00826d3bcc7dae2fd431de",
+  "data/pairs/A3_expectation_framing.csv": "84d22e33d5f5d4d0e4c04c99f3d5b70cad0a37c93f0055636830820a09fb74a0",
+  "data/pairs/A4_counter_factor.csv": "2ca66f8fb20f00cc88a18bf8ce1b12df777f49f987f65a89cd3e3ea1a34aae00",
+  "data/pairs/A4_generation_log.csv": "d408b24cac2984fdbbf7b198454d0977db82d1f16605e991a430032a4f69ec39",
+  "prompts/eligibility_screen.txt": "7a4a3758c83ca5f4c67bf9be82ccf5680098d71c0ddf90ba13c7afa08e82c505"
+}

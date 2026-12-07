@@ -20,7 +20,8 @@ less reliable classifier.
 
 ## Reproduce the paper's numbers
 
-No API key, model download or GPU is needed: the analysis reads the released pairs and predictions.
+No API key, model download or GPU is needed: the analysis reads the released pairs and predictions,
+and does not need the sentence text.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate    # Windows: .venv\Scripts\activate
@@ -46,17 +47,37 @@ Rates come with two-sided 95% Wilson intervals. Comparisons use exact McNemar te
 sentences; `b01` and `b10` are the discordant pairs (attack succeeded only against model A, only
 against model B), and their ratio is the paired odds ratio.
 
+## Restore the source sentences
+
+The 590 sentences from the Financial PhraseBank and SEntFiN 1.0 are not redistributed here
+(`LICENSE-DATA.md`): their text, and the parts of the perturbed sentences copied from them, are left
+out of `data/` and `prompts/eligibility_screen.txt`. To read the pairs or re-run the perturbation and
+classifier scripts, download the two datasets from Kaggle under their own licences and run
+
+```bash
+python -m src.restore_text --phrasebank path/to/all-data.csv --sentfin path/to/SEntFiN-v1.1.csv
+```
+
+- Financial PhraseBank, `all-data.csv`: https://www.kaggle.com/datasets/ankurzing/sentiment-analysis-for-financial-news
+- SEntFiN 1.0, `SEntFiN-v1.1.csv`: https://www.kaggle.com/datasets/ankurzing/aspect-based-sentiment-analysis-for-financial-news
+
+The script writes the full files in place and checks every one of them against the SHA-256 hashes in
+`data/text_manifest.json`, so the restored data are exactly those of the study. Add `--check` to
+verify without writing.
+
 ## Repository layout
 
 ```
 data/
   corpus.csv              657 sentences, reference labels, sources, eligibility screen
+  text_manifest.json      SHA-256 of the full files, checked by src/restore_text.py
   pairs/                  original and perturbed sentence of every pair, A1-A4, and the A4 generation log
   resources/              term dictionaries and the 19 documented A3 corrections
   README.md               data dictionary
 predictions/              every classifier's label for every original and perturbed sentence
 prompts/                  every prompt sent to a language model, verbatim
 src/
+  restore_text.py         rebuilds the source sentences not redistributed here
   perturbations/          how the pairs were built
   classifiers/            how the predictions were obtained
   analysis/               statistics and figures
@@ -124,8 +145,8 @@ Never commit a key.
 
 ## Licence
 
-Code and prompts: MIT (`LICENSE`). Data, predictions, results and figures: CC BY-NC-SA 4.0, because
-some source sentences carry non-commercial licences (`LICENSE-DATA.md`).
+CC BY 4.0 for the whole repository (`LICENSE`). The 590 sentences from the Financial PhraseBank and
+SEntFiN 1.0, whose licences are non-commercial, are not redistributed (`LICENSE-DATA.md`).
 
 ## Responsible use
 

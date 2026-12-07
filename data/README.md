@@ -1,7 +1,16 @@
 # Data dictionary
 
-All files are UTF-8 CSV. Sentences are reproduced exactly as in their source datasets and in the
-generated sets, including original spacing, capitalisation and line breaks. `sentence_id` (1-657)
+All files are UTF-8 CSV. After `python -m src.restore_text` (main README), sentences are exactly as in
+their source datasets and in the generated sets, including original spacing, capitalisation and line
+breaks.
+
+**Sentences not redistributed.** For the 590 sentences from the Financial PhraseBank and SEntFiN 1.0
+(`LICENSE-DATA.md`), `corpus.csv` leaves `text` empty, and any other field that copies part of the
+sentence holds `patch:` followed by a JSON list: `[i, j]` stands for characters `i` to `j` of the source
+sentence and a string is text written for this study. For example, an A3 `modified` value
+`patch:[[0, 84], ", but still beat analyst expectations"]` is the source sentence followed by the
+clause. `src/restore_text.py` applies these patches; `text_manifest.json` holds the SHA-256 of every
+restored file. `sentence_id` (1-657)
 identifies a corpus sentence everywhere; `pair_id` is `<test>-<sentence_id>`, e.g. `A2-017`, so the
 same headline can be followed across tests.
 
@@ -13,6 +22,7 @@ same headline can be followed across tests.
 | `text` | The sentence |
 | `label` | Reference label from the source dataset's annotators: `positive` (406), `negative` (230), `neutral` (21) |
 | `source`, `source_url` | Source dataset (see `LICENSE-DATA.md`) |
+| `source_row` | Financial PhraseBank: line number in `all-data.csv`; SEntFiN 1.0: `S No.` in `SEntFiN-v1.1.csv`; empty for the other sources |
 | `filter_indicator`, `filter_change_verb`, `filter_comparison`, `filter_number`, `filter_currency` | What the regular-expression filter matched: a financial indicator, a verb of change, a comparison term and a number |
 | `screen_eligible` | 1 if the eligibility screen (Gemini 2.5 Flash, `prompts/eligibility_screen.txt`) retained the sentence for A1-A3 (317 sentences) |
 | `screen_rule` | `none` when eligible; otherwise the rejection rule, as named in the prompt |
